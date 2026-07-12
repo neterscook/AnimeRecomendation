@@ -1,2 +1,2 @@
 # AnimeRecomendation
-KNN and Matrix SVD based anime recommendation algorithms with data analysis. The data used is retreived from kaggle and availible in this repository’s data branch.
+KNN and Matrix SVD based anime recommendation algorithms with data analysis. The data used is retreived from kaggle and availible in this repository’s data branch. The code provided in the main branch is made for use in Google Colab for orginazational purposes and accesses the data from MyDrive in Google drive so if you want to use it there make sure you upload the data into your drive and allow Google permission to access it when you run. If you use Jupyter Notebook or another environment, the code is easily adaptable, just change the upload method. 
